@@ -3,8 +3,8 @@ P0001,,completed,38179254,2026-12-25T10:02:43.150Z,
 P0001,S0001,completed,,,pass|38179254|2026-12-25T10:04:30.332Z
 P0002,,completed,38179254,2026-12-25T10:11:27.227Z,
 P0002,S0001,completed,,,pass|38179254|2026-12-25T10:12:28.059Z
-P0003,,validation_required,38179254,2026-12-25T10:24:36.016Z,
-P0003,S0001,validation_required,,,
+P0003,,completed,38179254,2026-12-25T10:24:36.016Z,
+P0003,S0001,completed,,,pass|38179254|2026-12-25T10:26:45.432Z
 P0004,,encoding_required,,,
 P0004,S0001,pending,,,
 P0005,,encoding_required,,,
