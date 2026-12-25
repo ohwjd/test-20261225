@@ -5,8 +5,8 @@ P0002,,completed,38179254,2026-12-25T10:11:27.227Z,
 P0002,S0001,completed,,,pass|38179254|2026-12-25T10:12:28.059Z
 P0003,,completed,38179254,2026-12-25T10:24:36.016Z,
 P0003,S0001,completed,,,pass|38179254|2026-12-25T10:26:45.432Z
-P0004,,encoding_required,,,
-P0004,S0001,pending,,,
+P0004,,validation_required,38179254,2026-12-25T10:32:39.907Z,
+P0004,S0001,validation_required,,,
 P0005,,encoding_required,,,
 P0005,S0001,pending,,,
 T0001,,encoding_required,,,
